@@ -1,0 +1,13 @@
+{
+  "name": "jitter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Reverse HTTP proxy that injects deterministic faults from a scenario",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test"
+  }
+}
