@@ -1,5 +1,7 @@
 # jitter
 
+[![CI](https://github.com/M-2000-0/jitter/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/M-2000-0/jitter/actions/workflows/ci.yml)
+
 An HTTP proxy that injects latency, 5xx responses, truncated bodies, connection resets, and duplicate deliveries from a declarative scenario, to test whether your client actually retries correctly.
 
 **The failure it prevents:** retry logic that is only tested against a happy server. Duplicate charges, lost writes, and retry storms all live in the gap between "the request failed" and "did the server process it?"
@@ -48,4 +50,8 @@ When no rule matches, the proxy forwards method, path, headers, and body to the 
 
 `node --test` (Node 24, no dependencies). Seven tests: pass-through, delay, status override (with `times`), truncate, reset, duplicate, and seeded determinism across 40 requests. Upstream and proxy both bind port 0 on 127.0.0.1.
 
-Status: working, tests passing.
+Status: passing — 7 tests on CI ([run history](https://github.com/M-2000-0/jitter/actions)).
+
+---
+
+Part of a ten-repo systems portfolio — [M-2000-0](https://github.com/M-2000-0). MIT licensed.
