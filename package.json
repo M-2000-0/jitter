@@ -9,5 +9,13 @@
   },
   "scripts": {
     "test": "node --test"
-  }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/M-2000-0/jitter.git"
+  },
+  "files": [
+    "src"
+  ]
 }
